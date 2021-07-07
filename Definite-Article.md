@@ -2,7 +2,6 @@
 * Denoting persons or things already mentioned, under discussion, implied or otherwise presumed familiar to listeners or readers
 
 ## When to use?
-### Base use-case
 * Before a noun when we believe the listener/reader knows exactly what we are referring to, 
   * because there is only one
   * because there is only one in that context
