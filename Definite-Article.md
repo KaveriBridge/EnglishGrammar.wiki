@@ -7,6 +7,8 @@
   * because there is only one in that context
   * because we have already mentioned it
 
+Further reading: https://learnenglish.britishcouncil.org/english-grammar-reference/definite-article-the
+
 ## When NOT to use?
 * When you talk about things in general.
 * Most proper nouns
@@ -73,3 +75,6 @@
 ###  Acronyms
 * You need to use "the" before acronyms when the letters are pronounced individually, not as a word.
   * The UN is meeting on Saturday.
+
+
+* Further information: http://www.englishteachermelanie.com/grammar-when-not-to-use-the-definite-article/
