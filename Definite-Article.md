@@ -7,7 +7,9 @@
   * because there is only one in that context
   * because we have already mentioned it
 
-Further reading: https://learnenglish.britishcouncil.org/english-grammar-reference/definite-article-the
+Further reading: 
+1. https://learnenglish.britishcouncil.org/english-grammar-reference/definite-article-the
+1. https://www.englishcurrent.com/grammar/definite-article-place-names-geography/
 
 ## When NOT to use?
 * When you talk about things in general.
