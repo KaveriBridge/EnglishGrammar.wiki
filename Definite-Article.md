@@ -34,15 +34,31 @@
 |Streets| 
 
 * Sports and other physical activities do not need an article. 
+* Noun + number
+ ** He’s staying at the Ashoka hotel in room 400.
+* If the acronym is pronounced as a word, don’t use the.
+ ** UNESCO was formed in 1946.
 
 ## Exceptions to the rule
-#### Countries
-##### Countries whose names include words like kingdom, states or republic
-* The United Kingdom
-* The Kingdom of Saudi Arabia
-* The United States of America
-* The People's Republic of China
-##### Countries which have plural nouns as their names
-* The Netherlands
-* The Philipines
-  
+### Countries
+* Countries whose names include words like kingdom, states, or republic
+ ** The United Kingdom
+ ** The Kingdom of Saudi Arabia
+ ** The United States of America
+ ** The People's Republic of China
+* Countries which have plural nouns as their names
+ ** The Netherlands
+ ** The Philipines
+### Names of Rivers, Seas, Oceans, etc.
+* The Cauvery river
+* The Indian Ocean
+* The Arabian Sea
+* The Bay of Bengal
+### Deserts
+* The Thar Desert
+### Mountain ranges
+* The Himalayas
+
+###  Acronyms
+* You need to use "the" before acronyms when the letters are pronounced individually, not as a word.
+ ** The UN is meeting on Saturday.
