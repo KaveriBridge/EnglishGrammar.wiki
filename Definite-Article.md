@@ -15,15 +15,28 @@
 ### When NOT to use?
 * When you talk about things in general.
 * You don’t need to use an article with a proper noun.
-|-|Examples|
+
+|Type|Examples|
+|-|-|
 |Holidays | Christmas, Diwali|
-|Most countries | Christmas, Diwali|
- ** Most countries, states, cities, towns, continents, single lakes, or single mountains
- ** Companies
- ** Universities
- ** Subjects
- ** Languages
- ** Most places - home, school
+|Most countries | India, France, China|
+|States||
+|Cities, Towns| Bangalore, Hubli|
+|Continents| Europe, Asia|
+|Single lake| Ulsoor Lake|
+|Single mountains| Mount Everest|
+|Companies| Google, Infosys, Vodafone|
+|Universities| |
+|Subjects| Maths, Science, Physics
+|Languages| English, French, Kannada
+
+* You don’t need to use an article with most places, locations and streets
+|Type|Examples|
+|-|-|
+|Most places | home, school, 
+|Locations | 
+|Streets| MG Road
+
  
 
 
