@@ -1,4 +1,4 @@
 ## About
 
 ## See also
-* [Definite article]
+* [[Definite article]]
