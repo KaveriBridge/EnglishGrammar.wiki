@@ -59,6 +59,11 @@
 ### Mountain ranges
 * The Himalayas
 
+### Names that Have the Preposition ‘Of’
+* The Tower of Hanoi 
+* The Leaning Tower of Pisa
+* The University of Mysore
+
 ###  Acronyms
 * You need to use "the" before acronyms when the letters are pronounced individually, not as a word.
   * The UN is meeting on Saturday.
