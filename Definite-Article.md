@@ -11,9 +11,19 @@
   * because there is only one
   * because there is only one in that context
   * because we have already mentioned it
-### Other use-cases
+
+### Advanced use-cases
 #### Countries
 ##### Countries whose names include words like kingdom, states or republic
-### Before proper nouns
-  * Do not use any article
+* the United Kingdom
+* the Kingdom of Saudi Arabia
+* the United States of America
+* the People's Republic of China
+##### Countries which have plural nouns as their names
+* the Netherlands
+* the Philipines
+* the United States of America
+* the People's Republic of China
+##### Other countries
+* Zero article
   
