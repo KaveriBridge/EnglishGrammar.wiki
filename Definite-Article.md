@@ -24,6 +24,9 @@
 |Universities| |
 |Subjects| Maths, Science, Physics
 |Languages| English, French, Kannada
+|Airports|
+|Stations|
+
 
 * Most places, locations and streets
 
@@ -58,6 +61,9 @@
 * The Thar Desert
 ### Mountain ranges
 * The Himalayas
+
+### Name of buildings
+* We usually use ‘the’ before the names of buildings.
 
 ### Names that Have the Preposition ‘Of’
 * The Tower of Hanoi 
