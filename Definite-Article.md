@@ -1,9 +1,5 @@
-## About
-* The
-
 ## What does using 'the' mean?
 * Denoting persons or things already mentioned, under discussion, implied or otherwise presumed familiar to listeners or readers
-* "The" is the most commonly used word in the English language
 
 ## When to use?
 ### Base use-case
@@ -12,7 +8,7 @@
   * because there is only one in that context
   * because we have already mentioned it
 
-### When NOT to use?
+## When NOT to use?
 * When you talk about things in general.
 * You don’t need to use an article with a proper noun.
 
@@ -31,16 +27,16 @@
 |Languages| English, French, Kannada
 
 * You don’t need to use an article with most places, locations and streets
+
 |Type|Examples|
 |-|-|
 |Most places | home, school, 
 |Locations | 
-|Streets| MG Road
+|Streets| 
 
- 
+* Sports and other physical activities do not need an article. 
 
-
-### Advanced use-cases
+## Exceptions to the rule
 #### Countries
 ##### Countries whose names include words like kingdom, states or republic
 * The United Kingdom
@@ -50,8 +46,4 @@
 ##### Countries which have plural nouns as their names
 * The Netherlands
 * The Philipines
-##### Other countries
-* France is in Europe.
-* India is the 7th largest country.
-* Germany is a rich country.
   
